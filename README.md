@@ -4,6 +4,9 @@
 - **BA in History** – *University of Minnesota* (3.82 GPA)  
 
 ## **Technical Skills**
-- **Programming Languages**: Python (proficient), C++ (proficient), C (working knowledge)  
-- **Frameworks and Tools**: Qt (working knowledge), QML (working knowledge), Git (working knowledge), GitHub (working knowledge), Visual Studio (proficient)  
-- **Software Development**: Data Structures (proficient), Object-Oriented Design (proficient), Multi-threading (working knowledge)  
+- **Programming Languages**: Python (proficient), C++ (proficient), C (proficient)  
+- **Frameworks and Tools**: Qt (working knowledge), QML (working knowledge), Git (proficient), GitHub/Bitbucket (proficient), VS Code(proficient), STM32CubeIDE (proficient), Python Pytests (proficient)
+- **Software Development**: Data Structures (proficient), Object-Oriented Design (proficient), Multi-threading (working knowledge), Embedded firmware (working knowledge)
+
+## **Relevant Experience**
+- **Inspire Medical Systems**: Software Engineer Intern
