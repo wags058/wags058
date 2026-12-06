@@ -2,6 +2,10 @@
 - **MS in Computer Science** (In Progress) – St. Cloud State University | 4.0 GPA
 - **BA in History** – University of Minnesota | 3.82 GPA
 
+- ## Certificates
+- **AI in Medtech and Healthcare** – University of Minnesota, Technological Leadership Institute | 20 hours of training | 2026
+- **nRF Connect SDK Fundamentals** – Nordic Semiconductor Developer Academy | 2026
+
 ## Technical Skills
 - **Programming:** Python, C++, C
 - **Machine Learning:** TensorFlow, Keras, CNNs, image classification, data augmentation, model evaluation
