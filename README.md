@@ -1,9 +1,12 @@
+## Education
+- **MS in Computer Science** (In Progress) – St. Cloud State University | 4.0 GPA
+- **BA in History** – University of Minnesota | 3.82 GPA
 
-## **Education**
-- **MS in Computer Science** (In Progress) – *St. Cloud State University* (4.0 GPA)  
-- **BA in History** – *University of Minnesota* (3.82 GPA)  
-
-## **Technical Skills**
-- **Programming Languages**: Python (proficient), C++ (proficient), C (proficient)  
-- **Frameworks and Tools**: Qt (working knowledge), QML (working knowledge), Git (proficient), VS Code (proficient), STM32CubeIDE (proficient), Pytest (proficient)
-- **Software Development**: Data Structures (proficient), Object-Oriented Design (proficient), Multi-threading (working knowledge), Embedded firmware (working knowledge)
+## Technical Skills
+- **Programming:** Python, C++, C
+- **Machine Learning:** TensorFlow, Keras, CNNs, image classification, data augmentation, model evaluation
+- **Testing and Automation:** Pytest
+- **Embedded Development:** STM32, GPIO, interrupts, embedded firmware
+- **GUI Development:** Qt, QML
+- **Development Tools:** Git, GitHub, VS Code, PyCharm, STM32CubeIDE
+- **Software Fundamentals:** Data structures, algorithms, object-oriented design, multithreading
