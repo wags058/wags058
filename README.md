@@ -17,3 +17,4 @@
 
 - **AI in Medtech and Healthcare** – University of Minnesota, Technological Leadership Institute | 20 hours of training | 2026
 - **nRF Connect SDK Fundamentals** – Nordic Semiconductor Developer Academy | 2026
+- **Designing Low-Power Bluetooth LE Products** – Nordic Semiconductor Developer Academy | 2026
