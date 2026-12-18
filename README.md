@@ -7,11 +7,11 @@
 
 - **Programming:** Python, C++, C
 - **Machine Learning:** TensorFlow, Keras, CNNs, image classification, data augmentation, model evaluation
-- **Testing and Automation:** Pytest
-- **Embedded Development:** STM32, GPIO, interrupts, embedded firmware
-- **GUI Development:** Qt, QML
+- **Testing and Automation:** pytest, unit testing, hardware-in-the-loop (HIL) testing, automated testing, test-driven development (TDD) 
+- **Embedded Development:** STM32, embedded firmware, Nordic nRF54, Zephyr RTOS, Bluetooth Low Energy (BLE)
+- **GUI Development:** Qt, QML, PySide6
 - **Development Tools:** Git, GitHub, VS Code, PyCharm, STM32CubeIDE
-- **Software Fundamentals:** Data structures, algorithms, object-oriented design, multithreading
+- **Software Fundamentals:** data structures, algorithms, object-oriented design, multithreading, debugging
 
 ## Certificates
 
